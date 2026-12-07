@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url=https://www.instagram.com/dsc.pucp/">
+  <title>DSC PUCP</title>
+</head>
+<body>
+  <p><a id="respaldo" href="#">Ir a DSC PUCP</a></p>
+  <script>
+    const DESTINO = document.querySelector('meta[http-equiv="refresh"]').content.slice("0; url=".length);
+    document.getElementById("respaldo").href = DESTINO;
+    location.replace(DESTINO);
+  </script>
+</body>
+</html>
